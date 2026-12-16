@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jita: מדריכים</title>
+<style>
+  :root { --paper:#FAF8F5; --ink:#141414; --muted:#6B6B6B; --line:#E8E4DE; --accent:#B35C12; --on:#FFFFFF; }
+  @media (prefers-color-scheme: dark) { :root { --paper:#121212; --ink:#EDEBE7; --muted:#A9A6A0; --line:#2A2A2A; --accent:#F0A35E; --on:#141414; } }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Rubik,Arial,sans-serif; }
+  nav { position:sticky; top:0; background:var(--paper); border-bottom:1px solid var(--line); padding:12px 16px; display:flex; gap:16px; align-items:center; }
+  nav b { margin-inline-end:auto; } nav a { color:var(--accent); text-decoration:none; }
+  section { max-width:720px; margin:0 auto; padding:24px 16px 32px; border-bottom:1px solid var(--line); scroll-margin-top:56px; }
+  h1 { font-size:28px; line-height:1.25; margin:8px 0 12px; }
+  .muted { color:var(--muted); font-size:14px; margin:0; }
+  img { width:100%; height:auto; border-radius:14px; border:1px solid var(--line); display:block; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; margin:14px 0 0; }
+  .btn { display:inline-block; padding:12px 22px; border-radius:14px; background:var(--accent); color:var(--on); font-weight:600; text-decoration:none; }
+  .btn.alt { background:transparent; color:var(--accent); border:2px solid var(--accent); }
+</style>
+</head>
+<body>
+<nav><b>Jita 自他</b><a href="#coach">למאמן</a><a href="#athlete">לספורטאי</a></nav>
+<section id="coach">
+  <h1>מדריך למאמן</h1>
+  <a href="coach.png"><img src="coach.png" alt="מדריך למאמן" loading="lazy"></a>
+  <div class="btns"><a class="btn" href="coach.pdf" download>הורדת PDF</a><a class="btn alt" href="coach.png" download>הורדת תמונה (לוואטסאפ)</a></div>
+</section>
+<section id="athlete">
+  <h1>מדריך לספורטאי</h1>
+  <a href="athlete.png"><img src="athlete.png" alt="מדריך לספורטאי" loading="lazy"></a>
+  <div class="btns"><a class="btn" href="athlete.pdf" download>הורדת PDF</a><a class="btn alt" href="athlete.png" download>הורדת תמונה (לוואטסאפ)</a></div>
+  <p class="muted" style="margin-top:16px">הצילומים עם נתוני הדגמה (אנשים בדויים).</p>
+</section>
+</body>
+</html>
